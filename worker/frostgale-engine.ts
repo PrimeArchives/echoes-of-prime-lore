@@ -114,11 +114,16 @@ export function encounter(s:any){
 }
 export function act(s:any,player:string|null,dm:boolean,b:any,now:number){
  settle(s,now)
- if(['pause','resume','reset','resetAll','initialize','upgrade','release','archives'].includes(b.action)){
+ if(['pause','resume','reset','resetAll','initialize','upgrade','release','archives','connection'].includes(b.action)){
   if(!dm)throw Error('Alleen de Architect mag deze actie uitvoeren.')
   if(b.action==='pause')s.paused=true
   if(b.action==='resume')s.paused=false
   if(b.action==='upgrade')return s
+  if(b.action==='connection'){
+   if(typeof b.connected!=='boolean')throw Error('Ongeldige verbindingsstatus.')
+   s.online=b.connected;s.onlineAt=b.connected?now:null;s.archiveSignalLost=!b.connected
+   return s
+  }
   if(b.action==='archives'){
    if(typeof b.lost!=='boolean')throw Error('Ongeldige archiefstatus.')
    if(!b.lost&&(!s.online||readiness(s)!==4))throw Error('Initialiseer eerst de hoofdrelay voordat Archives wordt hersteld.')
@@ -164,7 +169,7 @@ export function act(s:any,player:string|null,dm:boolean,b:any,now:number){
   if(!analyze(cfg,p.rotations).valid)throw Error('Verbind bron, alle controlepunten en uitgang zonder beschadigde leiding.')
   if(p.phase<2){
    if(b.action!=='advance')throw Error('Voltooi eerst de aanvoer en het verdeelnet.')
-   if(!p.circuits.every(Boolean))throw Error('Herstel alle circuits en laat elke conditie minimaal 60% bereiken voor fasekalibratie.')
+   if(!p.circuits.every(Boolean))throw Error('Schakel alle circuits AAN om deze fase af te ronden.')
    p.history.push({phase:p.phase,at:now})
    if(p.phase<s.openedPhase){p.phase++;p.rotations=config(player,p.phase).cells.map(c=>c.initial)}
    else p.waiting=true

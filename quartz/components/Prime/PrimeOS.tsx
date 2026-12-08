@@ -4,6 +4,7 @@ import {
   QuartzComponentProps,
 } from "../types"
 
+import Gallery, { galleryAfterDOMLoaded } from "./gallery/Gallery"
 import ArchiveCard from "./ArchiveCard"
 import Navigation from "./navigation/navigation"
 import Messages from "./messages/messages"
@@ -546,6 +547,8 @@ const PrimeOS: QuartzComponent = (props: QuartzComponentProps) => {
             #messages-toggle:checked ~ .prime-app--messages {
               display: block;
             }
+
+            #gallery-toggle:checked ~ .prime-app--gallery { display: block; }
 
             #audio-toggle:checked ~ .prime-app--audio {
               display: block;
@@ -1152,6 +1155,8 @@ const PrimeOS: QuartzComponent = (props: QuartzComponentProps) => {
         aria-hidden="true"
       />
 
+      <input id="gallery-toggle" class="prime-app-toggle" type="checkbox" aria-hidden="true" />
+
       <input
         id="audio-toggle"
         class="prime-app-toggle"
@@ -1408,29 +1413,6 @@ const PrimeOS: QuartzComponent = (props: QuartzComponentProps) => {
               </div>
             </label>
 
-            <label
-              for="interactive-toggle"
-              class="archive-card tool prime-app-launcher"
-            >
-              <div class="archive-card-top">
-                <span class="archive-label">FIELD APPLICATION</span>
-                <span class="archive-led" aria-hidden="true"></span>
-              </div>
-
-              <div class="archive-card-header">
-              <div class="archive-card-icon">⌘</div>
-              <div>
-                <h3>Interactive</h3>
-                <p>Local equipment and terminal interfaces.</p>
-              </div>
-            </div>
-
-  <div class="archive-card-footer">
-    <span>AVAILABLE</span>
-    <span class="archive-open">OPEN →</span>
-  </div>
-</label>
-
 
 
             <label
@@ -1476,6 +1458,12 @@ const PrimeOS: QuartzComponent = (props: QuartzComponentProps) => {
                   OPEN →
                 </span>
               </div>
+            </label>
+
+            <label for="gallery-toggle" class="archive-card tool prime-app-launcher" role="button" tabIndex={0} aria-label="Gallery openen">
+              <div class="archive-card-top"><span class="archive-label">BEELDARCHIEF</span><span class="archive-led" aria-hidden="true"></span></div>
+              <div class="archive-card-header"><div class="archive-card-icon">▧</div><div><h3>Gallery</h3><p>Beelden uit jullie avontuur.</p></div></div>
+              <div class="archive-card-footer"><span>BESCHIKBAAR</span><span class="archive-open">OPEN →</span></div>
             </label>
 
             <label
@@ -1727,6 +1715,13 @@ const PrimeOS: QuartzComponent = (props: QuartzComponentProps) => {
         </div>
       </section>
 
+      <section class="prime-app prime-app--gallery" aria-label="Gallery">
+        <div class="prime-app__shell">
+          <header class="prime-app__topbar"><div><span class="prime-app__system">PAT-06 / BEELDARCHIEF</span><strong>Gallery</strong></div><label for="gallery-toggle" class="prime-app__close" role="button" tabIndex={0} aria-label="Terug naar Archives" title="Terug naar Archives">×</label></header>
+          <Gallery allFiles={props.allFiles ?? []} />
+        </div>
+      </section>
+
       <section
         class="prime-app prime-app--audio"
         aria-label="Audio Archive application"
@@ -1756,26 +1751,6 @@ const PrimeOS: QuartzComponent = (props: QuartzComponentProps) => {
           <AudioArchive allFiles={props.allFiles ?? []} />
         </div>
       </section>
-
-      <section
-          class="prime-app prime-app--interactive"
-          aria-label="Interactive application"
-      >
-        <div class="prime-app__shell">
-          <header class="prime-app__topbar">
-        <div>
-          <span class="prime-app__system">
-          PAT-03 / FIELD APPLICATION
-          </span>
-          <strong>Interactive</strong>
-        </div>
-
-            <a href="/" class="prime-app__close" aria-label="Terug naar start" title="Terug naar start" data-no-popover="true">×</a>
-        </header>
-
-          <Interactive />
-        </div>
-      </section>
       </div>
     </div>
   )
@@ -1786,6 +1761,8 @@ PrimeOS.afterDOMLoaded =
   primeArchiveSignalScript +
   "\n;\n" +
   primeAuthAfterDOMLoaded +
+  "\n;\n" +
+  galleryAfterDOMLoaded +
   "\n;\n" +
   audioArchiveAfterDOMLoaded +
   "\n;\n" +

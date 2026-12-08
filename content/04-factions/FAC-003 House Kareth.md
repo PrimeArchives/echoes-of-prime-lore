@@ -13,18 +13,53 @@ theme:
     accent: "#4da6ff"
 aliases:
  - House Kareth
-published: false
+published: true
 ---
-The Aether Syndicatorium
+# House Kareth
 
-<!-- Hidden faction shell. Public lore not yet curated. -->
+House Kareth is een oud adellijk huis dat ooit het militaire hart vormde van het **Aether Syndicate**.
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi eu suscipit dui. Vestibulum eu orci ligula. Duis volutpat erat at diam posuere gravida. Interdum et malesuada fames ac ante ipsum primis in faucibus. Interdum et malesuada fames ac ante ipsum primis in faucibus. Etiam molestie bibendum vehicula. Nam euismod a urna malesuada rutrum.
+Waar andere huizen hun invloed opbouwden met handel en technologie, ontleent Kareth zijn macht aan **orde, contract en gehoorzaamheid**.
 
-Fusce ac lectus congue elit varius venenatis eu non purus. Phasellus sem risus, cursus id neque et, scelerisque rhoncus justo. Aliquam eu lacinia sem. Suspendisse nec eros vel magna euismod dictum. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent sed euismod erat. Curabitur vulputate mauris et urna mollis placerat. Integer maximus feugiat dolor, ut consectetur ipsum dictum a. Donec eu eleifend justo. Aliquam cursus vulputate ligula. Curabitur ut tellus venenatis tortor pharetra commodo. Integer eu lobortis elit, a sollicitudin lectus. Suspendisse eu ultrices leo. Nunc vitae malesuada dolor. Vivamus condimentum quam non eros elementum maximus quis sit amet augue.
+Een overeenkomst is bindend. Een bevel wordt uitgevoerd. Verzet krijgt een antwoord.
 
-Vestibulum porta, magna non rutrum tempor, purus libero accumsan felis, ut lobortis nulla metus a tortor. Morbi tincidunt luctus mattis. Cras a felis rutrum, volutpat nulla sit amet, vulputate est. In facilisis sapien libero, ut sodales neque lobortis at. Sed congue interdum tellus at mattis. Maecenas dictum nisl id dui congue auctor. Etiam consectetur, diam quis mollis auctor, purus lacus aliquet libero, venenatis volutpat velit enim accumsan nulla. Nulla at malesuada libero. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas.
+## Kareth Enforcers
 
-Donec ac sapien metus. Pellentesque sagittis turpis nec sagittis consequat. Cras metus odio, dictum nec nibh at, gravida elementum nulla. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut metus est, accumsan viverra interdum quis, rhoncus nec risus. Curabitur nec pulvinar orci, quis fringilla augue. Donec in euismod mauris. Pellentesque non mi venenatis, consectetur neque nec, rutrum arcu. Donec non felis ut lectus ultricies mattis ac vel velit. Nullam sit amet enim fringilla, laoreet ante sit amet, pellentesque nunc. Duis et neque interdum, laoreet nunc ac, dapibus tellus.
+De **Kareth Enforcers** vormen de zichtbare militaire macht van het huis.
 
-Mauris elementum, erat eu molestie porta, mi velit volutpat urna, sed mollis leo nisi sed augue. Sed ac ex enim. Curabitur sit amet lorem eu risus pharetra tincidunt. Phasellus tortor enim, ultricies id posuere quis, pharetra quis nibh. Nullam nec diam fermentum, pellentesque sapien vel, fringilla odio. Duis venenatis ut nisl sit amet commodo. Vivamus faucibus tellus vel mauris semper, ut viverra nisi vehicula. Nam suscipit urna risus, in lacinia diam sodales nec. Pellentesque a mi sed dolor suscipit commodo.
+Gemaskerde gezichten, gestileerde uniformen en cybernetische aanpassingen geven hun optreden een bijna onpersoonlijk karakter. 
+Hun reputatie berust op ijzeren discipline en een ijskoude bereidheid om bevelen uit te voeren.
+
+Voor sommigen vertegenwoordigen zij veiligheid en stabiliteit.
+
+Voor anderen zijn zij het gezicht van onderdrukking.
+
+## Bevelstructuur
+
+| Rang | Functie |
+|---|---|
+| **Primarch of Kareth** | Hoogste gezag binnen het huis. |
+| **Tribunes** | Regionale bevelhebbers van koloniesteden en militaire zones. |
+| **Praetors** | Officieren en strategen die eenheden en militaire operaties leiden. |
+| **Custodes** | Cybernetisch versterkte, zwijgzame lijfwachten van de Primarch. |
+| **Legionarii** | Reguliere troepen, getraind in Aether-discipline en gehoorzaamheid. |
+
+## Lord Commander Seraphin Kareth
+
+De party heeft inmiddels de persoonlijke aandacht van **Lord Commander Seraphin Kareth** getrokken.
+
+Tijdens hun vlucht uit **Virex-9** werden zij door de Lord Commander zelf gevolgd.
+
+Zijn aanwezigheid maakte duidelijk dat hun vertrek niet onopgemerkt was gebleven.
+
+## Sporen in de Frozen Lattice
+
+In de **Frozen Lattice** ontdekte de party een laboratorium met herkenbare tekens van House Kareth.
+
+Het complex was bezet door goblins. Welke werkzaamheden hier plaatsvonden en wat de huidige betrokkenheid van het huis is, staat nog niet vast.
+
+## Relatie met de party
+
+**Reputatie: −1 — Handelsbeperkingen**
+
+De verhouding met House Kareth is gespannen. De party ondervindt beperkingen bij handel met het huis en zijn vertegenwoordigers.
